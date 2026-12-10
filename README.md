@@ -7,7 +7,7 @@ I love turning ideas into real, working AI systems — from persistent cognitive
 ---
 ## 📄 Resume
 
-[![Resume](https://img.shields.io/badge/Resume-View%20%2F%20Download-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/navonilmandal/Resume/blob/main/Navo_DA_AI_NEW.pdf)
+[![Resume](https://img.shields.io/badge/Resume-View%20%2F%20Download-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/navonilmandal/Resume/blob/main/Navonil_Mandal_Resume.pdf)
 
 ## 🧠 About Me
 
